@@ -293,3 +293,5 @@ jupyter notebook
 <div align="center">
 <i>All values are in INR · Data as of 12 Jun 2026 · Synthetic data generated for portfolio purposes</i>
 </div>
+#   C r e d i t - C a r d - R i s k - S p e n d - I n t e l l i g e n c e - P l a t f o r m  
+ 
