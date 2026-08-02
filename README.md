@@ -285,13 +285,14 @@ jupyter notebook
 
 ## 👤 Author
 
-**Harshit Gupta**  
-[GitHub](https://github.com/HarshitGupta00) · [LinkedIn](https://linkedin.com/in/harshitgupta00)
+**Bhunesh Mittal**  
+[GitHub](https://github.com/bhuvneshmittal84) · [LinkedIn](https://www.linkedin.com/in/bhunesh-mittal-18b3b6288/)
 
 ---
 
 <div align="center">
-<i>All values are in INR · Data as of 12 Jun 2026 · Synthetic data generated for portfolio purposes</i>
+<i>All values are in INR · Data as of 12 Jun 2026 ·data generated for portfolio purposes</i>
 </div>
-#   C r e d i t - C a r d - R i s k - S p e n d - I n t e l l i g e n c e - P l a t f o r m  
+#   C r e d i t - C a r d - R i s k - S p e n d - I n t e l l i g e n c e - P l a t f o r m 
+ 
  
